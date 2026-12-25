@@ -1,0 +1,6 @@
+{
+  "name": "ATHEER OS — منظومة أثير للتسيير الذكي",
+  "description": "منصة التسيير المؤسسي المتكاملة لمجمع أثير تيارت (التعليم، التكوين المهني، الروضة، المالية، الموارد البشرية والجدولة).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
